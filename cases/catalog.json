@@ -1,0 +1,640 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "desert-ruins",
+      "name": "沙漠遗迹",
+      "kind": "production",
+      "platform": "Blender · Cycles",
+      "focus": "让六台相机共用一座遗迹",
+      "project_records": [
+        "成品核验.json",
+        "路线实测.json"
+      ],
+      "media": [
+        {
+          "caption": "前庭 · 巨拱与低桥",
+          "source": {
+            "size": [
+              3840,
+              2160
+            ],
+            "file": "02_巨拱门前庭.png",
+            "sha256": "6252bb99e97efcca6bb32e60f5ea266c42322266d3e121ecf6efb27e4bf61a16"
+          },
+          "preview": {
+            "size": [
+              1400,
+              788
+            ],
+            "file": "scene.jpg",
+            "bytes": 240585,
+            "sha256": "d5bae5530b60c78e7281ba12d5883835ba65d7afbbc186e438470fc82f76450b"
+          }
+        },
+        {
+          "caption": "东侧渠廊 · 廊内视点",
+          "source": {
+            "size": [
+              3840,
+              2160
+            ],
+            "file": "03_阴影渠廊.png",
+            "sha256": "8f35d1eba189ec77edf66420b7c81de8a2efd28f006ada95a214ddd1c531881b"
+          },
+          "preview": {
+            "size": [
+              1400,
+              788
+            ],
+            "file": "gallery.jpg",
+            "bytes": 183440,
+            "sha256": "582ae696f2828580fb9324b93456466e9a158375fd57c79475f08bee4ab8a2c5"
+          }
+        },
+        {
+          "caption": "在定稿鸟瞰上投影的路线",
+          "source": {
+            "size": [
+              4080,
+              2736
+            ],
+            "file": "探索路线总图.jpg",
+            "sha256": "defc9ac3df75f6fdf993d6d3eada47106c278b73896a4c283be5e89b39c10931"
+          },
+          "preview": {
+            "size": [
+              1900,
+              1274
+            ],
+            "file": "routes.jpg",
+            "bytes": 437667,
+            "sha256": "8034c48b90fb73e5f56609a1a106b18589d19062c0e192a438a0ec4d1fa2dc50"
+          }
+        }
+      ]
+    },
+    {
+      "id": "moonwake",
+      "name": "月汐鲸屿",
+      "kind": "production",
+      "platform": "Blender",
+      "focus": "区分镜头里的绘景与实体纵深",
+      "project_records": [
+        "film_check.json"
+      ],
+      "media": [
+        {
+          "caption": "月轮前的鲸群 · 主镜头",
+          "source": {
+            "size": [
+              2544,
+              1904
+            ],
+            "file": "Moonwake.png",
+            "sha256": "90d770b8577e35afab0f8d6a1da3146ba5170b873af57f570f232f27d8f9162e"
+          },
+          "preview": {
+            "size": [
+              1336,
+              1000
+            ],
+            "file": "scene.jpg",
+            "bytes": 256704,
+            "sha256": "f5a5e29f89b27b3481dc1ad9db2419dd4465fd5f4b3d3ac99a9791845af2746e"
+          }
+        },
+        {
+          "caption": "从偏轴机位观察实体与贴绘层深度",
+          "source": {
+            "size": [
+              1272,
+              952
+            ],
+            "file": "assembled_depth.png",
+            "sha256": "e930e0b0007c64acbe477bb8beeb9481c173e35caebce7acb9f3853d7a2a48f2"
+          },
+          "preview": {
+            "size": [
+              1272,
+              952
+            ],
+            "file": "depth.jpg",
+            "bytes": 73789,
+            "sha256": "864d1c57727a3676957bdb6c4c68ccc132b227175b9de8525a68619f108d3255"
+          }
+        },
+        {
+          "caption": "四秒单向游动",
+          "source": {
+            "size": [
+              2544,
+              1904
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 96,
+            "seconds": 4.0,
+            "file": "Moonwake.mp4",
+            "sha256": "de0b4c388112867fb4690b322d7162a713cb89accda7989a82695939ea40e5f4"
+          },
+          "preview": {
+            "size": [
+              960,
+              718
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 96,
+            "seconds": 4.0,
+            "file": "motion.mp4",
+            "bytes": 1182635,
+            "sha256": "32a448fa38fd7a1356f11907c978f6f422683fec58fe4e4b8c6108a2df69a252"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sunny-crossing",
+      "name": "晴日踏切",
+      "kind": "production",
+      "platform": "Blender",
+      "focus": "从连续帧定位窄墙端的闪烁",
+      "project_records": [
+        "墙端时域复核.md",
+        "墙端时域测量.json"
+      ],
+      "media": [
+        {
+          "caption": "修后彩色，第 39 帧",
+          "source": {
+            "size": [
+              900,
+              1200
+            ],
+            "file": "frame_0039.png",
+            "sha256": "ef288f28c3a04f35bcd604ed40ea151ddb29723ffe5193117ffc9a62392a9951"
+          },
+          "preview": {
+            "size": [
+              750,
+              1000
+            ],
+            "file": "scene.jpg",
+            "bytes": 126894,
+            "sha256": "7da2a3de2d28214bc88511620bbf3f71fb3964cada2d1fbe13ffe3d700f23720"
+          }
+        },
+        {
+          "caption": "修后白模，同一帧",
+          "source": {
+            "size": [
+              900,
+              1200
+            ],
+            "file": "frame_0039.png",
+            "sha256": "22d88c12271d9fa5486972df9d6e230d26272f661b88f12ee25f8b6b1882621f"
+          },
+          "preview": {
+            "size": [
+              750,
+              1000
+            ],
+            "file": "clay.jpg",
+            "bytes": 93203,
+            "sha256": "d90388ab0bd24dbbf9155cd318bf0a178cda26d6cb7c9238e0d043701c09e8df"
+          }
+        },
+        {
+          "caption": "墙端修前／修后 · 原速局部对照",
+          "source": {
+            "size": [
+              812,
+              726
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 36,
+            "seconds": 1.5,
+            "file": "墙端修前后_原片局部.mp4",
+            "sha256": "d09ee1dcca87c5ebbd8ade4c3fab1b97276253a41bacc227d0555987788c5d57"
+          },
+          "preview": {
+            "size": [
+              812,
+              726
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 36,
+            "seconds": 1.5,
+            "file": "wall-comparison.mp4",
+            "bytes": 141567,
+            "sha256": "dc7fd81c0cdccd5ba033e751a2e26033d0c7e0745ed3b999a7a117868ba9477a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ember-hall",
+      "name": "烬环回廊",
+      "kind": "production",
+      "platform": "Blender",
+      "focus": "把循环接点放回真实播放顺序",
+      "project_records": [
+        "encoded_check.json",
+        "qa.json"
+      ],
+      "media": [
+        {
+          "caption": "彩色定稿",
+          "source": {
+            "size": [
+              2688,
+              1792
+            ],
+            "file": "Ember_Hall.png",
+            "sha256": "fd1689be9e378a534fe9cde3cd2b04a587828918054e3b5db23dd25df57b64cd"
+          },
+          "preview": {
+            "size": [
+              1400,
+              933
+            ],
+            "file": "scene.jpg",
+            "bytes": 228307,
+            "sha256": "462ab2e8c19f4a10b57c209658f4a6ebee6ca941a93228de9a5ba2e5039da781"
+          }
+        },
+        {
+          "caption": "同机位白模",
+          "source": {
+            "size": [
+              2688,
+              1792
+            ],
+            "file": "Ember_Hall_Clay.png",
+            "sha256": "64c7b1fc1a662a7c1bc3c296e376aab41d3ed3a6a442cf34602520a4e29ccbe1"
+          },
+          "preview": {
+            "size": [
+              1400,
+              933
+            ],
+            "file": "clay.jpg",
+            "bytes": 146538,
+            "sha256": "811a8ea63298f5ea803e7280f9d1e071decdc766ecd3570540d9e536f48c5d2f"
+          }
+        },
+        {
+          "caption": "四秒循环",
+          "source": {
+            "size": [
+              1440,
+              960
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 96,
+            "seconds": 4.0,
+            "file": "take.mp4",
+            "sha256": "8ec739ce1f7ade14ad145836c186ae99f54eb05c59ed193991a0a2c646804a55"
+          },
+          "preview": {
+            "size": [
+              960,
+              640
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 96,
+            "seconds": 4.0,
+            "file": "loop.mp4",
+            "bytes": 1108873,
+            "sha256": "c010e3123dde7f58cf52510bbeecd6fb6ae9988ae0906801e431a2099ac86793"
+          }
+        }
+      ]
+    },
+    {
+      "id": "starfall-archive",
+      "name": "星隙遗物厅",
+      "kind": "production",
+      "platform": "Blender",
+      "focus": "给局部返修划出可测的保护范围",
+      "project_records": [
+        "protected_comparison.json"
+      ],
+      "media": [
+        {
+          "caption": "遗物厅 V2 · 彩色成图",
+          "source": {
+            "size": [
+              2688,
+              1792
+            ],
+            "file": "Starfall_Archive_v2.png",
+            "sha256": "de9fd20c1882c490cadfb6e48d182d2f8b0b35a0c290c099f651590f4d7b46ac"
+          },
+          "preview": {
+            "size": [
+              1400,
+              933
+            ],
+            "file": "scene.jpg",
+            "bytes": 201711,
+            "sha256": "e2b421005065365ae24b8307c909c56f3445c3a8bab78c4de3f463969ef1ad12"
+          }
+        },
+        {
+          "caption": "五组受保护主体的轮廓对照",
+          "source": {
+            "size": [
+              880,
+              626
+            ],
+            "file": "protected_overlay.png",
+            "sha256": "68e5dd71b0a8f25a062e153517518cfb24fe10156fba581961d5f0a6a07cfcc8"
+          },
+          "preview": {
+            "size": [
+              880,
+              626
+            ],
+            "file": "silhouettes.jpg",
+            "bytes": 65271,
+            "sha256": "c9a8a07de46aa9d719eb8535754ae754668d4c3a4ebddd316b6f693a2384b86f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "autumn-village",
+      "name": "徽派晒秋古村",
+      "kind": "production",
+      "platform": "Blender → Unreal Engine 5",
+      "focus": "让调光和晨风在同一引擎里接受复查",
+      "project_records": [
+        "01_主相机_Final_Lit_R2_5.png",
+        "02_R2与R2_5局部对照.png",
+        "徽派晒秋古村_晨风_4K.mp4"
+      ],
+      "media": [
+        {
+          "caption": "UE · R2.5 最终机位",
+          "source": {
+            "size": [
+              3840,
+              2160
+            ],
+            "file": "01_主相机_Final_Lit_R2_5.png",
+            "sha256": "f22d0ead6b8bb74732a763c21b75ad18ddf472731ec5d491b98557d00dc2577c"
+          },
+          "preview": {
+            "size": [
+              1400,
+              788
+            ],
+            "file": "scene.jpg",
+            "bytes": 303922,
+            "sha256": "574fa7f8ea0fb8984111666774041af140a26b06b96163cfbdf09b28c559e708"
+          }
+        },
+        {
+          "caption": "R2 与 R2.5 的局部光影对照",
+          "source": {
+            "size": [
+              3840,
+              2160
+            ],
+            "file": "02_R2与R2_5局部对照.png",
+            "sha256": "83c2260ce623296bd4889b1011257a0f306c4aa6ad2407f5569b667f2d0e481c"
+          },
+          "preview": {
+            "size": [
+              1900,
+              1069
+            ],
+            "file": "comparison.jpg",
+            "bytes": 381401,
+            "sha256": "c468b024ee87ed3060c099a8e0a2e27e7fa1ec2d8d8ab4b91bf620e50913fed4"
+          }
+        },
+        {
+          "caption": "晨风 · 十秒引擎出片",
+          "source": {
+            "size": [
+              3840,
+              2160
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 240,
+            "seconds": 10.0,
+            "file": "徽派晒秋古村_晨风_4K.mp4",
+            "sha256": "d96771a12a11b1a9235a66160398a9f53c9b424def5b6f3e1e1a0b5b857d447e"
+          },
+          "preview": {
+            "size": [
+              960,
+              540
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 240,
+            "seconds": 10.0,
+            "file": "morning.mp4",
+            "bytes": 2751632,
+            "sha256": "fc2941790ef0958453b174338036ae1b0013992b376a6a87375f39471c4727a7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "retro-home",
+      "name": "复古住宅",
+      "kind": "production",
+      "platform": "Blender → Unreal Engine 5",
+      "focus": "用真实门铰与同机位缓冲图解决门口取景",
+      "project_records": [
+        "D02_LivingDoor_Hinge.json",
+        "最终复查.json"
+      ],
+      "media": [
+        {
+          "caption": "客厅 B · Lit",
+          "source": {
+            "size": [
+              3840,
+              2560
+            ],
+            "file": "02_客厅_B_Lit.png",
+            "sha256": "e25513ed6e2267b47ee6977fd2f39f1cf004529b6d79b8b3bbad02a3d98c545f"
+          },
+          "preview": {
+            "size": [
+              1400,
+              933
+            ],
+            "file": "scene.jpg",
+            "bytes": 195462,
+            "sha256": "3cf7830a91955727d1e53fb5a08ba3c7254bdb096acebb5211126e687d0072ee"
+          }
+        },
+        {
+          "caption": "客厅 B · 同机位 Roughness",
+          "source": {
+            "size": [
+              3840,
+              2560
+            ],
+            "file": "06_客厅_B_Roughness.png",
+            "sha256": "dff75366ce7459e688931ac3d097ba8c540fada2549b71e0c56944347edb06e1"
+          },
+          "preview": {
+            "size": [
+              1400,
+              933
+            ],
+            "file": "roughness.jpg",
+            "bytes": 143566,
+            "sha256": "f38ea8fe22803f5bf148b98d32f8fab5dc93048366fd72f22d1d1ba99580fdf8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coastal-patrol",
+      "name": "海岸夏日巡线",
+      "kind": "production",
+      "platform": "Blender 资产 → Godot",
+      "focus": "把桥接进角色实际经过的路线",
+      "project_records": [
+        "实机核验.log"
+      ],
+      "media": [
+        {
+          "caption": "152 米处木桥 · 修后运行画面",
+          "source": {
+            "size": [
+              1440,
+              810
+            ],
+            "file": "02_木桥152米_后.png",
+            "sha256": "ba61cc1596f3853d6057bb480a0e6e0661f5608361692b863799fc38694273ed"
+          },
+          "preview": {
+            "size": [
+              1400,
+              788
+            ],
+            "file": "scene.jpg",
+            "bytes": 200389,
+            "sha256": "81f81c655713bda3d4182ac922dec5b850a329a42309f6f1d4c903b5a46298b9"
+          }
+        },
+        {
+          "caption": "相同位置 · 修前运行画面",
+          "source": {
+            "size": [
+              1440,
+              810
+            ],
+            "file": "02_木桥152米_前.png",
+            "sha256": "c43fdcfc446b41e68eb643598720b2550c3a2339a4d5cd93c5b60b7f0b771ecc"
+          },
+          "preview": {
+            "size": [
+              1400,
+              788
+            ],
+            "file": "before.jpg",
+            "bytes": 206878,
+            "sha256": "ac8fce2b55c39f5f888011d94e4310afc3d8d1560a5732ef794bcf9a45d8b512"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloudrest-shrine",
+      "name": "云上山祠",
+      "kind": "existing-regression",
+      "platform": "Blender · 既有回归基准",
+      "focus": "锁住第 49 帧，再续长彩色与白模",
+      "project_records": [
+        "anchor.json",
+        "sync.json"
+      ],
+      "media": [
+        {
+          "caption": "续长版 · 受保护的第 49 帧",
+          "source": {
+            "size": [
+              2064,
+              1152
+            ],
+            "file": "frame_000049.png",
+            "sha256": "21ea0021c10257b72a2f2570a7dc161d30542c671fa20c725179c1b9bfb8dd1d"
+          },
+          "preview": {
+            "size": [
+              1400,
+              781
+            ],
+            "file": "scene.jpg",
+            "bytes": 238262,
+            "sha256": "23185ecdb4195b8ce417d33aa3f6a736155e3ff230cf22fd14fb79be03150153"
+          }
+        },
+        {
+          "caption": "第 132 帧 · 彩色／白模剪辑对照",
+          "source": {
+            "size": [
+              1920,
+              536
+            ],
+            "file": "matched_frame_132.jpg",
+            "sha256": "8fe99935cba85ffe9050183d00d67c5b1d590c48f8ab5f48973f7f17e0a1f78f"
+          },
+          "preview": {
+            "size": [
+              1900,
+              530
+            ],
+            "file": "paired.jpg",
+            "bytes": 196379,
+            "sha256": "9a32b00828291e90181b3745987bc6153513cd64822209b590324f37c0948722"
+          }
+        },
+        {
+          "caption": "十秒原时长 · 彩色预览",
+          "source": {
+            "size": [
+              2064,
+              1152
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 240,
+            "seconds": 10.0,
+            "file": "Cloudrest_10s_Render.mp4",
+            "sha256": "89351de45084a0553dd9054864c283d381ef168a5e3b35a382c247e5423ef20f"
+          },
+          "preview": {
+            "size": [
+              960,
+              536
+            ],
+            "codec": "h264",
+            "fps": "24/1",
+            "frames": 240,
+            "seconds": 10.0,
+            "file": "motion.mp4",
+            "bytes": 3117049,
+            "sha256": "249b9c87041dc59d04f172c05bcae82c6360d2f4476ef59bea338c33ae7a2159"
+          }
+        }
+      ]
+    }
+  ]
+}

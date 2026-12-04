@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "routes": {
+    "前庭西岸至北口平台": true
+  },
+  "scene": "沙漠遗迹 · 五节点连续区域",
+  "frame": 2,
+  "source_file": "沙漠遗迹.blend",
+  "source_sha256": "14bface9ba4f15cc80ece0182bab71c2a83259d95cb11f48aedaed7886880c6c",
+  "plan_sha256": "39527189b83ff62b53da67ba325c9195d0bbdae0c99c214d9ec74efd9934c5a6",
+  "metres_per_unit": 1.0,
+  "settings": {
+    "spacing": 0.105,
+    "half_width": 0.25,
+    "height": 1.8,
+    "max_step": 0.25,
+    "floor_window": 0.53,
+    "foot_radius": 0.036,
+    "max_slope": 60.0
+  },
+  "segments": {
+    "前庭桥": {
+      "passed": true,
+      "samples": 243,
+      "endpoint_floor_m": [
+        -3.010197162628174,
+        -2.99800443649292
+      ],
+      "finding_count": 0,
+      "first_findings": []
+    },
+    "东岸至券门": {
+      "passed": true,
+      "samples": 315,
+      "endpoint_floor_m": [
+        -2.9974446296691895,
+        -2.993880033493042
+      ],
+      "finding_count": 0,
+      "first_findings": []
+    },
+    "东廊步道": {
+      "passed": true,
+      "samples": 558,
+      "endpoint_floor_m": [
+        -2.993880033493042,
+        -2.360884666442871
+      ],
+      "finding_count": 0,
+      "first_findings": []
+    },
+    "北口阶梯": {
+      "passed": true,
+      "samples": 132,
+      "endpoint_floor_m": [
+        -2.360884666442871,
+        0.10229790210723877
+      ],
+      "finding_count": 0,
+      "first_findings": []
+    }
+  },
+  "joins": [
+    {
+      "route": "前庭西岸至北口平台",
+      "segments": [
+        "前庭桥",
+        "东岸至券门"
+      ],
+      "nodes": [
+        "东岸",
+        "东岸"
+      ],
+      "passed": true,
+      "surface_delta_m": 0.0005598068237304688,
+      "findings": []
+    },
+    {
+      "route": "前庭西岸至北口平台",
+      "segments": [
+        "东岸至券门",
+        "东廊步道"
+      ],
+      "nodes": [
+        "券门",
+        "券门"
+      ],
+      "passed": true,
+      "surface_delta_m": 0.0,
+      "findings": []
+    },
+    {
+      "route": "前庭西岸至北口平台",
+      "segments": [
+        "东廊步道",
+        "北口阶梯"
+      ],
+      "nodes": [
+        "阶脚",
+        "阶脚"
+      ],
+      "passed": true,
+      "surface_delta_m": 0.0,
+      "findings": []
+    }
+  ]
+}

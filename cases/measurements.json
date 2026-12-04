@@ -1,0 +1,273 @@
+{
+  "desert-ruins": {
+    "records": [
+      {
+        "file": "成品核验.json",
+        "sha256": "61ee443d82dd704bfd197cf015a8c8c4fbf2308330edc555d61f650170d5d1b8"
+      },
+      {
+        "file": "路线实测.json",
+        "sha256": "dafb77322be0007967cfd8714c772d7d9fd411f11b7d5ee57d7c1e85049e8631"
+      }
+    ],
+    "measurements": {
+      "render_sizes": [
+        [
+          3840,
+          2160
+        ],
+        [
+          3840,
+          2160
+        ],
+        [
+          3840,
+          2160
+        ],
+        [
+          3840,
+          2160
+        ],
+        [
+          3840,
+          2160
+        ],
+        [
+          3840,
+          2160
+        ]
+      ],
+      "cycles_samples": 64,
+      "walking": {
+        "沙脊至前庭": {
+          "samples": 687,
+          "closed": false,
+          "pass": true
+        },
+        "前庭至高台再回前庭的闭环": {
+          "samples": 4818,
+          "closed": true,
+          "pass": true
+        },
+        "西阶经南侧检修渡板接回中庭": {
+          "samples": 2034,
+          "closed": false,
+          "pass": true
+        }
+      },
+      "source_sha256": "14bface9ba4f15cc80ece0182bab71c2a83259d95cb11f48aedaed7886880c6c"
+    }
+  },
+  "moonwake": {
+    "records": [
+      {
+        "file": "film_check.json",
+        "sha256": "eea51da1ac051bea5af34f53bcbb91902ac701ed91fdeb4ad01496e2f2e874bb"
+      }
+    ],
+    "measurements": {
+      "video": {
+        "width": 2544,
+        "height": 1904,
+        "sample_aspect_ratio": "1:1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/24",
+        "duration": "4.000000",
+        "nb_frames": "96"
+      },
+      "duration_s": 4.0,
+      "all_decoded_pts_equal_exact_24_fps": true,
+      "all_96_frames_compared_to_source_png_after_half_scale": true
+    }
+  },
+  "sunny-crossing": {
+    "records": [
+      {
+        "file": "墙端时域测量.json",
+        "sha256": "0a58f18b4d0ed4f9935a06022e8bce046f66609972380de3cd9bd15dae3170d2"
+      }
+    ],
+    "measurements": {
+      "raster": [
+        900,
+        1200
+      ],
+      "unit": "8-bit display luma Y prime = 0.2126 R prime + 0.7152 G prime + 0.0722 B prime",
+      "roi_exclusive": [
+        4,
+        832,
+        22,
+        1160
+      ],
+      "max_adjacent_mean_luma_jump": {
+        "before": {
+          "clay": {
+            "mp4": 55.54201,
+            "png": 55.2235
+          },
+          "color": {
+            "mp4": 15.17376,
+            "png": 15.64481
+          }
+        },
+        "after": {
+          "clay": {
+            "mp4": 0.04658,
+            "png": 0.00694
+          },
+          "color": {
+            "mp4": 0.06225,
+            "png": 0.01832
+          }
+        }
+      }
+    }
+  },
+  "ember-hall": {
+    "records": [
+      {
+        "file": "encoded_check.json",
+        "sha256": "a230553b7a685bbbe888acff4211473b61bce4d591b9b8a3e60be80565f7efb7"
+      },
+      {
+        "file": "制作与验收.md",
+        "sha256": "c0cb18c67e7c295f9e8b3bb59c8a6e487c39550366544a22db2c54c4bf2dbcd0"
+      }
+    ],
+    "measurements": {
+      "size": [
+        1440,
+        960
+      ],
+      "rate": "24",
+      "decoded": 96,
+      "unique_decoded_frames": 96,
+      "duration_seconds": 4.0,
+      "last_to_first_mean_rgb_delta_8bit": 0.5,
+      "seam_review_size": [
+        864,
+        576
+      ]
+    }
+  },
+  "starfall-archive": {
+    "records": [
+      {
+        "file": "protected_comparison.json",
+        "sha256": "111b62f1c5e913bcd81e0647b58b2fbeea458e322e9e03712149f054e5a5fa33"
+      }
+    ],
+    "measurements": {
+      "pieces": {
+        "A01": 260,
+        "A02": 53,
+        "A03": 157,
+        "A04": 144,
+        "A05": 201
+      },
+      "protected_pass": true,
+      "geometry_mask": {
+        "frames_compared": 96,
+        "raster_size": [
+          1344,
+          896
+        ],
+        "five_named_assets": [
+          "A01",
+          "A02",
+          "A03",
+          "A04",
+          "A05"
+        ],
+        "differing_pixel_count_across_all_frames": 0,
+        "per_asset_changed_pixels": {
+          "A01": 0,
+          "A02": 0,
+          "A03": 0,
+          "A04": 0,
+          "A05": 0
+        },
+        "nonmatching_frames": []
+      }
+    }
+  },
+  "autumn-village": {
+    "records": [
+      {
+        "file": "机位与渲染核验.json",
+        "sha256": "47a4710c7c1319de18baa12030f45860fcb071a5c1188d0177c68d07ffbd9419"
+      },
+      {
+        "file": "晨风_动画核验.json",
+        "sha256": "a129ae38870ab5fbe798882ddf18289d92fdf2ea494d8bd3d948fb6b12d02ec0"
+      }
+    ],
+    "measurements": {
+      "engine": "5.8.4-58902052+++UE5+Release-5.8",
+      "animation_source": {
+        "size": [
+          3840,
+          2160
+        ],
+        "fps": "24/1",
+        "frames": 240,
+        "seconds": 10.0
+      },
+      "animation_level": "L_AutumnVillage_AutumnBreeze",
+      "native_raster_registration": "ZERO_INTEGER_SHIFT"
+    }
+  },
+  "retro-home": {
+    "records": [
+      {
+        "file": "D02_LivingDoor_Hinge.json",
+        "sha256": "841361e529223f37825a1f0c60af12874c6bff4b144a550c5f5880e2d3001496"
+      },
+      {
+        "file": "定点修复记录.md",
+        "sha256": "2c61a3fa192fac4520f6cea1d6108465ac5a76ca2bcd57562478d8fc44694811"
+      }
+    ],
+    "measurements": {
+      "hinge_change_degrees": 2.75,
+      "camera": "B",
+      "focal_mm": 31.5,
+      "painting_samples": 2550,
+      "frame_samples": 4512,
+      "door_occlusions": 0
+    }
+  },
+  "coastal-patrol": {
+    "records": [
+      {
+        "file": "实机核验.log",
+        "sha256": "3bc3ded529adbb05bbbec5e21487a743b1a9298cf313e4de4f26894d16f9cbe0"
+      }
+    ],
+    "measurements": {
+      "runtime": "Godot",
+      "recorded_checks": [
+        "PASS road, bridge and pier physically traversed",
+        "PASS max surface error 0.090 m, sustained wall ticks 0",
+        "PENINSULA RIDE failures=0"
+      ]
+    }
+  },
+  "cloudrest-shrine": {
+    "records": [
+      {
+        "file": "sync.json",
+        "sha256": "12b04e12b0f71bb67c71bd3e8afff388a44dd4753b03d4009bd7288b27f61d1d"
+      }
+    ],
+    "measurements": {
+      "same_blend_sha256": "a9e68a556191e887314a424d03d6848766439af20e1f5fee48969929a18779dd",
+      "matching_timestamps": 240,
+      "timeline_start_s": 0,
+      "timeline_end_s": 10,
+      "frame49_time_s": 2,
+      "frame49_unchanged_mask_pixels": 1056768,
+      "changed_mask_pixels": 0
+    }
+  }
+}
